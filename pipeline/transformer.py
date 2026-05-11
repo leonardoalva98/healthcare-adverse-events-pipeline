@@ -57,9 +57,10 @@ def transform_reactions(records: list[dict]) -> pd.DataFrame:
                 "REACTION_MEDDRA_VERSION": _str(reaction.get("reactionmeddraversionpt")),
                 "REACTION_OUTCOME": _str(reaction.get("reactionoutcome")),
             })
-    return pd.DataFrame(rows) if rows else pd.DataFrame(
+    df = pd.DataFrame(rows) if rows else pd.DataFrame(
         columns=["SAFETYREPORTID", "REACTION_MEDDRA_PT", "REACTION_MEDDRA_VERSION", "REACTION_OUTCOME"]
     )
+    return df.drop_duplicates(subset=["SAFETYREPORTID", "REACTION_MEDDRA_PT"])
 
 
 def transform_drugs(records: list[dict]) -> pd.DataFrame:
