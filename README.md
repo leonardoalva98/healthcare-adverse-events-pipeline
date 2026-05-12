@@ -62,6 +62,37 @@ run_pipeline.py       # entry point
 explore_openfda.py    # API exploration script
 ```
 
+## Key findings (January 1–16 2024, 51,265 reports)
+
+**Most reported drugs**
+| Drug | Reports |
+|---|---|
+| Dupilumab | 4,765 |
+| Copper (IUD) | 2,224 |
+| Evolocumab | 2,062 |
+| Tirzepatide (Mounjaro) | 1,993 |
+| Adalimumab | 1,952 |
+
+**Highest death rates** (drugs with 50+ reports)
+| Drug | Total Reports | Deaths | Death Rate |
+|---|---|---|---|
+| Alcohol | 339 | 318 | 93.8% |
+| Fentanyl Citrate | 97 | 83 | 85.6% |
+| Fentanyl | 834 | 682 | 81.8% |
+| Amphetamine | 58 | 47 | 81.0% |
+| Methadone | 99 | 58 | 58.6% |
+
+**Most common reactions in fatal reports**
+| Reaction | Reports |
+|---|---|
+| Death | 2,732 |
+| Completed suicide | 870 |
+| Drug abuse | 727 |
+| Toxicity to various agents | 463 |
+| Cardio-respiratory arrest | 287 |
+
+> Data covers January 1–16 2024. The FDA API caps results at 26,000 records per query, so figures represent a sample of total reports for the period.
+
 ## Tech stack
 
 - **Python** — pipeline logic
